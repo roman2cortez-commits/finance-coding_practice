@@ -1,0 +1,136 @@
+Company,Website,Contact Name,Contact Email,Title,Vertical,Est. Revenue ($M),Employees,Stage,Owner,Last Activity
+Northwind Analytics,https://www.northwindanalytics.com,Drew Lewis,drew@northwindanalytics.com,President,Fintech,6.9,291,Meeting Held,R. Cortez,2026-09-10
+Drift Cloud,https://www.driftcloud.com,Jordan Davis,jordan@driftcloud.com,CFO,GovTech,52.1,400,Contacted,R. Cortez,2026-06-16
+Delta Works,https://www.deltaworks.com,Jordan Lewis,jordan@deltaworks.com,CEO,Legal Tech,18.4,25,Engaged,J. Lee,2026-10-08
+Ridge Software,https://www.ridgesoftware.com,Blake Lopez,blake@ridgesoftware.com,COO,HR Tech,27.7,68,Diligence,M. Shah,2026-07-27
+Harbor Systems,https://www.harborsystems.com,Jamie Nguyen,jamie@harborsystems.com,Founder & CEO,Cybersecurity,75.9,58,Engaged,R. Cortez,2026-06-26
+Beacon Health,https://www.beaconhealth.com,Drew Brown,drew@beaconhealth.com,Founder & CEO,Insurance Tech,39.4,391,Identified,R. Cortez,2026-08-29
+Granite Labs,https://www.granitelabs.com,Pat Hall,pat@granitelabs.com,CEO,GovTech,23.4,69,Engaged,J. Lee,2026-09-01
+Drift Health,https://www.drifthealth.com,Blake Brown,blake@drifthealth.com,CFO,Legal Tech,67.7,156,Meeting Held,K. Brooks,2026-06-02
+Harbor Pay,https://www.harborpay.com,Riley Davis,riley@harborpay.com,President,Healthcare IT,49.1,265,Identified,,2026-08-23
+Forge Cloud,https://www.forgecloud.com,Blake Davis,blake@forgecloud.com,COO,Supply Chain,17.0,314,Contacted,K. Brooks,2026-10-17
+Iron Analytics,https://www.ironanalytics.com,Blake Brown,blake@ironanalytics.com,CEO,Cybersecurity,6.1,236,Engaged,,2026-11-03
+Willow Labs,https://www.willowlabs.com,Dana Wilson,dana@willowlabs.com,CEO,Supply Chain,42.0,356,Contacted,K. Brooks,2026-05-15
+Summit Cloud,https://www.summitcloud.com,Quinn Lopez,quinn@summitcloud.com,CEO,Construction Tech,68.5,108,Contacted,M. Shah,2026-09-04
+Quarry Works,https://www.quarryworks.com,Avery Patel,avery@quarryworks.com,COO,Healthcare IT,23.4,78,Contacted,M. Shah,2026-06-13
+"Harbor Software, Inc.",http://harborsoftware.com,Casey Hall,casey@harborsoftware.com,Founder & CEO,GovTech,78.2,105,Diligence,R. Cortez,2026-08-26
+Willow Analytics,https://www.willowanalytics.com,Pat Kim,pat@willowanalytics.com,CFO,,26.3,377,Contacted,M. Shah,2026-10-29
+Orbit Pay,https://www.orbitpay.com,Avery Martinez,avery@orbitpay.com,COO,Construction Tech,61.5,119,Identified,J. Lee,2026-08-28
+Zenith Analytics,https://www.zenithanalytics.com,Sam Clark,sam@zenithanalytics.com,CFO,EdTech,79.6,347,Contacted,K. Brooks,2026-10-10
+Cedar Systems,https://www.cedarsystems.com,Reese Brown,reese@cedarsystems.com,President,Legal Tech,56.2,345,Engaged,K. Brooks,2026-11-05
+Lumen Pay,https://www.lumenpay.com,Pat Clark,pat@lumenpay.com,CFO,Construction Tech,8.5,134,Passed,J. Lee,2026-07-24
+Ridge Pay,https://www.ridgepay.com,Morgan Wilson,morgan@ridgepay.com,Founder & CEO,,74.8,164,Contacted,M. Shah,2026-07-26
+Lumen Works,https://www.lumenworks.com,Chris Young,chris@lumenworks.com,Founder & CEO,Supply Chain,73.4,261,Passed,M. Shah,2026-08-15
+Keystone Pay,https://www.keystonepay.com,Drew Nguyen,drew@keystonepay.com,President,Legal Tech,73.6,77,Contacted,K. Brooks,2026-05-23
+Pinnacle Works,https://www.pinnacleworks.com,Casey Kim,casey@pinnacleworks.com,COO,Supply Chain,38.4,356,Identified,K. Brooks,2026-08-28
+Quarry Labs,https://www.quarrylabs.com,Pat Lopez,pat@quarrylabs.com,COO,GovTech,18.5,291,Diligence,M. Shah,2026-06-27
+  Bright Cloud ,http://brightcloud.com,Reese Garcia,reese@brightcloud.com,COO,GovTech,6.9,209,Contacted,K. Brooks,2026-07-19
+Apex Works,https://www.apexworks.com,Alex Chen,alex@apexworks.com,CFO,Construction Tech,25.0,371,Passed,K. Brooks,2026-10-01
+Ember Works,https://www.emberworks.com,Dana Patel,dana@emberworks.com,Founder & CEO,Supply Chain,20.3,116,Identified,R. Cortez,2026-09-08
+Zenith Health,https://www.zenithhealth.com,Pat Chen,pat@zenithhealth.com,Founder & CEO,Construction Tech,3.2,384,Diligence,M. Shah,2026-07-04
+Falcon Health,https://www.falconhealth.com,Morgan Patel,morgan@falconhealth.com,President,Legal Tech,42.0,82,Passed,R. Cortez,2026-09-08
+Echo Pay LLC,http://echopay.com,Dana Lewis,,COO,Cybersecurity,65.8,273,Contacted,K. Brooks,2026-08-31
+Harbor Software,https://www.harborsoftware.com,Casey Hall,casey@harborsoftware.com,Founder & CEO,GovTech,78.2,105,Diligence,R. Cortez,2026-09-25
+Atlas Pay,https://www.atlaspay.com,Pat Patel,pat@atlaspay.com,Founder & CEO,Fintech,46.0,228,Engaged,J. Lee,2026-06-29
+Apex Systems,https://www.apexsystems.com,Morgan Hall,morgan@apexsystems.com,CFO,GovTech,47.7,150,Identified,K. Brooks,2026-08-13
+Pinnacle Health LLC,http://pinnaclehealth.com,Jamie Wilson,jamie@pinnaclehealth.com,CEO,Construction Tech,73.0,169,Engaged,R. Cortez,2026-09-05
+Iron Works,https://www.ironworks.com,Dana Smith,dana@ironworks.com,CEO,Supply Chain,30.0,275,Contacted,M. Shah,2026-11-02
+Lumen Cloud,https://www.lumencloud.com,Reese Lopez,reese@lumencloud.com,President,Construction Tech,35.0,120,Meeting Held,K. Brooks,2026-06-13
+Granite Works,https://www.graniteworks.com,Jordan Martinez,jordan@graniteworks.com,COO,Insurance Tech,73.8,286,Identified,R. Cortez,2026-09-23
+Iron Pay,https://www.ironpay.com,Riley Davis,riley@ironpay.com,CEO,Supply Chain,67.8,274,contacted ,J. Lee,2026-08-06
+Ridge Cloud,https://www.ridgecloud.com,Blake Lewis,blake@ridgecloud.com,COO,Legal Tech,10.3,352,Contacted,,2026-07-27
+Orbit Analytics,https://www.orbitanalytics.com,Quinn Brown,quinn@orbitanalytics.com,COO,Supply Chain,69.2,234,Contacted,R. Cortez,2026-06-06
+Maple Software,https://www.maplesoftware.com,Blake Wilson,blake@maplesoftware.com,CEO,Cybersecurity,76.0,253,Engaged,M. Shah,2026-09-28
+Maple Pay,https://www.maplepay.com,Drew Patel,drew@maplepay.com,President,Construction Tech,4.2,88,Contacted,J. Lee,2026-10-21
+Falcon Analytics,https://www.falconanalytics.com,Jamie Smith,jamie@falconanalytics.com,COO,Legal Tech,44.5,385,Passed,K. Brooks,2026-09-08
+Drift Works LLC,http://driftworks.com,Jamie Martinez,jamie@driftworks.com,COO,Legal Tech,68.9,225,Identified,K. Brooks,2026-04-13
+Zenith Systems,https://www.zenithsystems.com,Taylor Smith,taylor@zenithsystems.com,Founder & CEO,EdTech,56.3,171,Engaged,M. Shah,2026-07-11
+Delta Labs,https://www.deltalabs.com,Jamie Kim,jamie@deltalabs.com,CEO,HR Tech,4.6,298,Identified,J. Lee,2026-11-08
+Bright Pay,https://www.brightpay.com,Pat Young,pat@brightpay.com,President,Cybersecurity,79.9,265,Diligence,K. Brooks,2026-06-25
+Zenith Labs,https://www.zenithlabs.com,Jordan Hall,jordan@zenithlabs.com,President,Construction Tech,67.1,161,Meeting Held,J. Lee,2026-06-07
+  Lumen Labs ,http://lumenlabs.com,Morgan Davis,morgan@lumenlabs.com,Founder & CEO,GovTech,72.9,87,Identified,J. Lee,2026-07-24
+Ember Analytics,https://www.emberanalytics.com,Avery Martinez,avery@emberanalytics.com,CFO,Supply Chain,4.7,352,Contacted,R. Cortez,2026-06-18
+Iron Cloud,https://www.ironcloud.com,Drew Hall,drew@ironcloud.com,Founder & CEO,Cybersecurity,44.1,216,Contacted,R. Cortez,2026-10-19
+Vertex Labs,https://www.vertexlabs.com,Blake Lopez,blake@vertexlabs.com,CFO,Insurance Tech,61.7,208,Contacted,M. Shah,2026-09-22
+Harbor Works,https://www.harborworks.com,Morgan Hall,morgan@harborworks.com,CEO,Supply Chain,63.7,32,Contacted,J. Lee,2026-10-17
+Union Pay,https://www.unionpay.com,Jordan Patel,jordan@unionpay.com,COO,Supply Chain,6.4,185,Meeting Held,M. Shah,2026-09-29
+Iron Health,https://www.ironhealth.com,Pat Davis,pat@ironhealth.com,CEO,Insurance Tech,34.4,130,Passed,R. Cortez,2026-07-14
+Pinnacle Health,https://www.pinnaclehealth.com,Jamie Wilson,jamie@pinnaclehealth.com,CEO,Construction Tech,73.0,169,Engaged,R. Cortez,2026-10-05
+  Maple Systems ,http://maplesystems.com,Jamie Smith,jamie@maplesystems.com,COO,Fintech,57.9,135,Identified,M. Shah,2026-05-25
+Vertex Health,https://www.vertexhealth.com,Taylor Clark,taylor@vertexhealth.com,CEO,,8.2,31,Diligence,R. Cortez,2026-07-01
+Cedar Analytics,https://www.cedaranalytics.com,Morgan Lewis,morgan@cedaranalytics.com,Founder & CEO,Supply Chain,11.3,28,Passed,K. Brooks,2026-07-31
+Harbor Labs,https://www.harborlabs.com,Morgan Clark,morgan@harborlabs.com,Founder & CEO,HR Tech,12.2,289,contacted ,J. Lee,2026-09-21
+Atlas Cloud,https://www.atlascloud.com,Quinn Kim,quinn@atlascloud.com,Founder & CEO,Healthcare IT,71.7,69,Meeting Held,J. Lee,2026-09-25
+Keystone Works,https://www.keystoneworks.com,Pat Chen,pat@keystoneworks.com,President,Healthcare IT,26.4,122,Contacted,M. Shah,2026-07-13
+ORBIT ANALYTICS,http://orbitanalytics.com,Quinn Brown,quinn@orbitanalytics.com,COO,Supply Chain,69.2,234,Contacted,R. Cortez,2026-05-07
+Atlas Labs,https://www.atlaslabs.com,Dana Chen,dana@atlaslabs.com,President,Insurance Tech,11.9,310,Identified,R. Cortez,2026-07-21
+Keystone Software,https://www.keystonesoftware.com,Quinn Chen,not-an-email,Founder & CEO,Construction Tech,77.3,79,Contacted,M. Shah,2026-10-15
+"Keystone Software, Inc.",http://keystonesoftware.com,Quinn Chen,quinn@keystonesoftware.com,Founder & CEO,Construction Tech,77.3,79,Contacted,M. Shah,2026-09-15
+Drift Systems,https://www.driftsystems.com,Jamie Brown,,Founder & CEO,Supply Chain,36.6,29,Contacted,K. Brooks,2026-09-28
+Granite Health,https://www.granitehealth.com,Pat Brown,pat@granitehealth.com,CEO,Construction Tech,56.0,373,Contacted,M. Shah,2026-07-04
+Juniper Cloud,https://www.junipercloud.com,Jordan Lopez,jordan@junipercloud.com,President,EdTech,53.9,50,Contacted,M. Shah,2026-11-06
+Cedar Software,https://www.cedarsoftware.com,Quinn Lopez,quinn@cedarsoftware.com,COO,Insurance Tech,5.8,50,Identified,M. Shah,2026-09-12
+Northwind Cloud,https://www.northwindcloud.com,Jordan Hall,,CFO,Legal Tech,55.5,356,contacted ,K. Brooks,2026-06-04
+Cedar Labs,https://www.cedarlabs.com,Taylor Kim,taylor@cedarlabs.com,President,Cybersecurity,76.2,359,Meeting Held,R. Cortez,2026-09-26
+Cedar Pay,https://www.cedarpay.com,Drew Young,drew@cedarpay.com,CEO,Fintech,7.7,387,Contacted,R. Cortez,2026-09-07
+Orbit Health,https://www.orbithealth.com,Dana Lewis,dana@orbithealth.com,COO,Supply Chain,60.9,230,Identified,R. Cortez,2026-07-12
+Zenith Works,https://www.zenithworks.com,Taylor Chen,taylor@zenithworks.com,COO,Fintech,47.4,366,Identified,J. Lee,2026-06-18
+Vertex Software,https://www.vertexsoftware.com,Morgan Brown,morgan@vertexsoftware.com,CEO,GovTech,61.1,130,Diligence,K. Brooks,2026-06-20
+Granite Pay,https://www.granitepay.com,Taylor Chen,taylor@granitepay.com,CEO,Fintech,37.2,370,Identified,R. Cortez,2026-10-29
+Orbit Labs,https://www.orbitlabs.com,Dana Lewis,,COO,Legal Tech,23.5,374,Identified,R. Cortez,2026-07-12
+Bright Software,https://www.brightsoftware.com,Riley Chen,riley@brightsoftware.com,COO,Construction Tech,19.5,220,Passed,J. Lee,2026-08-04
+Delta Systems,https://www.deltasystems.com,Pat Brown,pat@deltasystems.com,COO,Construction Tech,29.2,41,Identified,K. Brooks,2026-10-11
+Beacon Works,https://www.beaconworks.com,Quinn Young,quinn@beaconworks.com,CFO,Fintech,55.0,256,Identified,M. Shah,2026-06-06
+Cobalt Cloud,https://www.cobaltcloud.com,Dana Lewis,dana@cobaltcloud.com,CEO,Supply Chain,30.6,235,Identified,K. Brooks,2026-06-18
+Echo Pay,https://www.echopay.com,Dana Lewis,dana@echopay.com,COO,Cybersecurity,65.8,273,Contacted,K. Brooks,2026-09-30
+Willow Systems,https://www.willowsystems.com,Quinn Young,quinn@willowsystems.com,President,Healthcare IT,53.6,292,Contacted,R. Cortez,2026-09-22
+Juniper Labs,https://www.juniperlabs.com,Sam Clark,sam@juniperlabs.com,COO,Supply Chain,58.8,283,Contacted,R. Cortez,2026-09-21
+Falcon Labs,https://www.falconlabs.com,Blake Smith,blake@falconlabs.com,COO,Insurance Tech,5.8,60,Contacted,M. Shah,2026-10-11
+Ridge Systems,https://www.ridgesystems.com,Alex Clark,alex@ridgesystems.com,President,Healthcare IT,80.0,194,Identified,R. Cortez,2026-05-27
+Tidal Analytics,https://www.tidalanalytics.com,Blake Lewis,blake@tidalanalytics.com,CFO,HR Tech,51.0,218,Engaged,M. Shah,2026-05-21
+Granite Cloud,https://www.granitecloud.com,Jordan Nguyen,jordan@granitecloud.com,CFO,Construction Tech,11.9,135,Diligence,J. Lee,2026-08-02
+Cedar Works,https://www.cedarworks.com,Sam Smith,sam@cedarworks.com,Founder & CEO,Healthcare IT,47.6,292,Identified,M. Shah,2026-10-26
+Lumen Analytics,https://www.lumenanalytics.com,Chris Lopez,chris@lumenanalytics.com,Founder & CEO,Fintech,24.5,245,Identified,K. Brooks,2026-06-17
+Apex Pay LLC,http://apexpay.com,Chris Davis,chris@apexpay.com,CEO,Fintech,55.5,289,Meeting Held,M. Shah,2026-09-12
+Bright Cloud,https://www.brightcloud.com,Reese Garcia,,COO,GovTech,6.9,209,Contacted,K. Brooks,2026-08-18
+Willow Cloud,https://www.willowcloud.com,Drew Davis,drew@willowcloud.com,COO,Insurance Tech,3.7,53,Passed,J. Lee,2026-06-23
+Lumen Health,https://www.lumenhealth.com,Morgan Lewis,morgan@lumenhealth.com,Founder & CEO,Legal Tech,23.4,56,Identified,J. Lee,2026-06-21
+Ridge Pay LLC,http://ridgepay.com,Morgan Wilson,morgan@ridgepay.com,Founder & CEO,Construction Tech,74.8,164,contacted ,M. Shah,2026-06-26
+Delta Software,https://www.deltasoftware.com,Taylor Garcia,taylor@deltasoftware.com,Founder & CEO,,32.5,93,Engaged,R. Cortez,2026-07-26
+Keystone Cloud,https://www.keystonecloud.com,Chris Lewis,chris@keystonecloud.com,COO,HR Tech,74.9,274,Identified,R. Cortez,2026-08-29
+Harbor Cloud,https://www.harborcloud.com,Taylor Martinez,taylor@harborcloud.com,CEO,Legal Tech,34.1,306,Identified,R. Cortez,2026-06-04
+Forge Software,https://www.forgesoftware.com,Alex Davis,alex@forgesoftware.com,President,Legal Tech,31.0,50,Passed,M. Shah,2026-06-03
+Maple Systems,https://www.maplesystems.com,Jamie Smith,jamie@maplesystems.com,COO,Fintech,57.9,135,Identified,M. Shah,2026-06-24
+Forge Systems,https://www.forgesystems.com,Taylor Garcia,taylor@forgesystems.com,CEO,EdTech,37.7,319,Contacted,R. Cortez,2026-09-11
+Summit Pay,https://www.summitpay.com,Jamie Kim,jamie@summitpay.com,COO,HR Tech,26.5,131,contacted ,J. Lee,2026-07-30
+Drift Analytics,https://www.driftanalytics.com,Blake Martinez,blake@driftanalytics.com,CEO,Construction Tech,34.9,337,Contacted,K. Brooks,2026-07-06
+Ember Cloud,https://www.embercloud.com,Casey Garcia,casey@embercloud.com,COO,Insurance Tech,15.7,285,Diligence,K. Brooks,2026-09-16
+Union Software,https://www.unionsoftware.com,Reese Young,reese@unionsoftware.com,COO,Fintech,36.4,200,Engaged,K. Brooks,2026-10-01
+Ridge Works,https://www.ridgeworks.com,Avery Smith,avery@ridgeworks.com,Founder & CEO,Construction Tech,67.2,375,Contacted,,2026-05-23
+LUMEN WORKS,http://lumenworks.com,Chris Young,not-an-email,Founder & CEO,,73.4,261,Passed,M. Shah,2026-07-16
+Echo Cloud,https://www.echocloud.com,Jordan Young,jordan@echocloud.com,CFO,Cybersecurity,45.5,235,Identified,M. Shah,2026-08-08
+Drift Works,https://www.driftworks.com,Jamie Martinez,jamie@driftworks.com,COO,Legal Tech,68.9,225,Identified,K. Brooks,2026-05-13
+Falcon Software,https://www.falconsoftware.com,Avery Kim,avery@falconsoftware.com,Founder & CEO,Cybersecurity,22.3,384,Meeting Held,J. Lee,2026-06-02
+Cobalt Health,https://www.cobalthealth.com,Riley Garcia,riley@cobalthealth.com,Founder & CEO,Fintech,49.9,210,Engaged,J. Lee,2026-07-05
+Vertex Systems,https://www.vertexsystems.com,Avery Chen,avery@vertexsystems.com,President,HR Tech,30.1,247,Identified,M. Shah,2026-09-11
+  Cedar Analytics ,http://cedaranalytics.com,Morgan Lewis,,Founder & CEO,Supply Chain,11.3,28,Passed,K. Brooks,2026-07-01
+Lumen Software,https://www.lumensoftware.com,Alex Young,alex@lumensoftware.com,President,EdTech,39.7,195,Identified,K. Brooks,2026-07-25
+Delta Analytics,https://www.deltaanalytics.com,Riley Lewis,riley@deltaanalytics.com,COO,Cybersecurity,7.9,210,Contacted,K. Brooks,2026-06-27
+Ridge Health,https://www.ridgehealth.com,Sam Patel,sam@ridgehealth.com,President,Legal Tech,10.8,169,Diligence,R. Cortez,2026-06-18
+Tidal Pay,https://www.tidalpay.com,Reese Garcia,reese@tidalpay.com,President,Supply Chain,50.4,290,Meeting Held,K. Brooks,2026-07-21
+Apex Pay,https://www.apexpay.com,Chris Davis,chris@apexpay.com,CEO,Fintech,55.5,289,Meeting Held,M. Shah,2026-10-12
+Granite Systems,https://www.granitesystems.com,Dana Smith,dana@granitesystems.com,President,Supply Chain,45.8,279,Passed,R. Cortez,2026-09-09
+Tidal Labs,https://www.tidallabs.com,Chris Chen,chris@tidallabs.com,Founder & CEO,Supply Chain,38.2,399,contacted ,R. Cortez,2026-07-15
+Union Analytics,https://www.unionanalytics.com,Drew Hall,drew@unionanalytics.com,COO,Fintech,5.2,337,Engaged,J. Lee,2026-09-30
+Lumen Labs,https://www.lumenlabs.com,Morgan Davis,not-an-email,Founder & CEO,GovTech,72.9,87,Identified,J. Lee,2026-08-23
+Willow Works,https://www.willowworks.com,Pat Martinez,pat@willowworks.com,Founder & CEO,HR Tech,18.7,339,Diligence,K. Brooks,2026-09-06
+BRIGHT PAY,http://brightpay.com,Pat Young,pat@brightpay.com,President,Cybersecurity,79.9,265,Diligence,K. Brooks,2026-05-26
+Summit Works,https://www.summitworks.com,Sam Kim,sam@summitworks.com,President,Construction Tech,13.8,108,Identified,J. Lee,2026-10-21
+Echo Software,https://www.echosoftware.com,Pat Davis,pat@echosoftware.com,Founder & CEO,Legal Tech,35.4,209,Engaged,J. Lee,2026-06-05
+Cobalt Software,https://www.cobaltsoftware.com,Blake Brown,blake@cobaltsoftware.com,Founder & CEO,Construction Tech,45.4,211,Identified,J. Lee,2026-10-23
+Forge Pay,https://www.forgepay.com,Drew Lopez,drew@forgepay.com,President,EdTech,48.2,387,Identified,K. Brooks,2026-05-26
+Zenith Software,https://www.zenithsoftware.com,Chris Brown,not-an-email,CFO,Legal Tech,80.0,262,Identified,K. Brooks,2026-06-16
+Quarry Systems,https://www.quarrysystems.com,Taylor Chen,taylor@quarrysystems.com,President,Cybersecurity,43.3,148,Identified,M. Shah,2026-09-09
+Union Cloud,https://www.unioncloud.com,Jamie Garcia,jamie@unioncloud.com,President,Construction Tech,10.0,39,Diligence,J. Lee,2026-06-02
+MAPLE PAY,http://maplepay.com,Drew Patel,drew@maplepay.com,President,Construction Tech,4.2,88,Contacted,J. Lee,2026-09-21
+Maple Health,https://www.maplehealth.com,Riley Patel,riley@maplehealth.com,COO,HR Tech,79.0,168,Engaged,K. Brooks,2026-05-17
