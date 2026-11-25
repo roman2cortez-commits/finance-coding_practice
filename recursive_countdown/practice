@@ -1,0 +1,7 @@
+def count_up(n):
+    if n == 9:
+        print("liftoff!")
+    else:
+        print(n)
+        count_up(n+1)
+count_up(3)
